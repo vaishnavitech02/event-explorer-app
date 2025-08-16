@@ -1,5 +1,3 @@
-# event-explorer-app
-Event Explorer - React Native app for College Crave internship
 # Event Explorer App
 
 A React Native mobile application for discovering and registering for events, developed as part of the College Crave internship assignment.
